@@ -1,0 +1,24 @@
+{
+    "fps":  24,
+    "sizes":  {
+                  "desktop":  1600,
+                  "mobile":  960
+              },
+    "sequences":  {
+                      "1-vine":  {
+                                     "frames":  124,
+                                     "clips":  [
+                                                   124
+                                               ]
+                                 },
+                      "2-kitchen":  {
+                                        "frames":  496,
+                                        "clips":  [
+                                                      124,
+                                                      124,
+                                                      124,
+                                                      124
+                                                  ]
+                                    }
+                  }
+}

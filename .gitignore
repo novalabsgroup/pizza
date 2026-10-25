@@ -1,0 +1,13 @@
+# Dependencies and build output
+node_modules
+dist
+*.tsbuildinfo
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local editor and Claude Code settings
+.vscode
+.claude/settings.local.json
